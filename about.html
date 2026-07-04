@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FoodieExpress | Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/6d2ea823d0.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">Foodie<span>Express</span></a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li>
+          <a href="cart.html">
+            Cart <span class="cart-count" id="cart-count">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="tag">Fast Delivery • Fresh Meals • Great Taste</span>
+        <h1>Delicious Food Delivered To Your Door</h1>
+        <p>
+          Craving something tasty? Order fresh, hot, and delicious meals from your
+          favorite restaurants in minutes with FoodieExpress.
+        </p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn">Order Now</a>
+          <a href="about.html" class="btn btn-outline">Learn More</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200" alt="Delicious Pizza" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Choose Us</h2>
+        <p>We make food ordering easy, quick, and reliable.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="card feature-card">
+          <i class="fas fa-bolt"></i>
+          <h3>Fast Delivery</h3>
+          <p>Get your food delivered quickly and safely to your location.</p>
+        </div>
+
+        <div class="card feature-card">
+          <i class="fas fa-utensils"></i>
+          <h3>Fresh & Tasty</h3>
+          <p>Enjoy fresh ingredients and delicious meals prepared with care.</p>
+        </div>
+
+        <div class="card feature-card">
+          <i class="fas fa-headset"></i>
+          <h3>24/7 Support</h3>
+          <p>Our support team is always ready to help you with your orders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Dishes -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-title">
+        <h2>Popular Dishes</h2>
+        <p>Try our most loved dishes from the menu.</p>
+      </div>
+
+      <div class="menu-grid">
+        <div class="card food-card">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900" alt="Pizza">
+          <div class="food-card-content">
+            <h3>Cheese Pizza</h3>
+            <p>Loaded with cheese, fresh veggies, and rich tomato sauce.</p>
+            <div class="food-bottom">
+              <span>₹249</span>
+              <button 
+                class="small-btn add-to-cart"
+                data-id="1"
+                data-name="Cheese Pizza"
+                data-price="249"
+                data-image="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card food-card">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900" alt="Burger">
+          <div class="food-card-content">
+            <h3>Classic Burger</h3>
+            <p>Juicy grilled patty with fresh lettuce, cheese, and sauces.</p>
+            <div class="food-bottom">
+              <span>₹179</span>
+              <button 
+                class="small-btn add-to-cart"
+                data-id="2"
+                data-name="Classic Burger"
+                data-price="179"
+                data-image="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card food-card">
+          <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=900" alt="Pasta">
+          <div class="food-card-content">
+            <h3>White Sauce Pasta</h3>
+            <p>Creamy pasta tossed with herbs, veggies, and parmesan.</p>
+            <div class="food-bottom">
+              <span>₹199</span>
+              <button 
+                class="small-btn add-to-cart"
+                data-id="3"
+                data-name="White Sauce Pasta"
+                data-price="199"
+                data-image="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=900"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card food-card">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=900" alt="Salad Bowl">
+          <div class="food-card-content">
+            <h3>Healthy Salad Bowl</h3>
+            <p>A colorful mix of vegetables, greens, and healthy toppings.</p>
+            <div class="food-bottom">
+              <span>₹149</span>
+              <button 
+                class="small-btn add-to-cart"
+                data-id="4"
+                data-name="Healthy Salad Bowl"
+                data-price="149"
+                data-image="https://images.unsplash.com/photo-1544025162-d76694265947?w=900"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card food-card">
+          <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=900" alt="French Fries">
+          <div class="food-card-content">
+            <h3>French Fries</h3>
+            <p>Golden crispy fries served hot with seasoning and dips.</p>
+            <div class="food-bottom">
+              <span>₹99</span>
+              <button 
+                class="small-btn add-to-cart"
+                data-id="5"
+                data-name="French Fries"
+                data-price="99"
+                data-image="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=900"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card food-card">
+          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=900" alt="Sandwich">
+          <div class="food-card-content">
+            <h3>Veg Sandwich</h3>
+            <p>Toasted sandwich with veggies, cheese, and tasty spreads.</p>
+            <div class="food-bottom">
+              <span>₹129</span>
+              <button 
+                class="small-btn add-to-cart"
+                data-id="6"
+                data-name="Veg Sandwich"
+                data-price="129"
+                data-image="https://images.unsplash.com/photo-1550547660-d9450f859349?w=900"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-title">
+        <h2>What Our Customers Say</h2>
+        <p>Real feedback from our happy customers.</p>
+      </div>
+
+      <div class="testimonial-grid">
+        <div class="card testimonial-card">
+          <p>"Super fast delivery and the pizza was still hot. Loved it!"</p>
+          <h4>- Priya</h4>
+        </div>
+
+        <div class="card testimonial-card">
+          <p>"Very easy to order and the food quality is excellent."</p>
+          <h4>- Rahul</h4>
+        </div>
+
+        <div class="card testimonial-card">
+          <p>"One of the best food delivery websites I've used. Clean design too!"</p>
+          <h4>- Sneha</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta section">
+    <div class="container cta-box">
+      <div>
+        <h2>Ready to order your favorite meal?</h2>
+        <p>Fresh, tasty food is just one click away.</p>
+      </div>
+      <a href="contact.html" class="btn">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>FoodieExpress</h3>
+        <p>Your trusted food delivery partner for quick and delicious meals.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <p>Email: info@foodieexpress.com</p>
+        <p>Phone: +91 98765 43210</p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 FoodieExpress. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
